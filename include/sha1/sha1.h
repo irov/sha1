@@ -35,6 +35,6 @@
 #include <stddef.h>
 #include <stdint.h>
 
-void sha1_buffer(const void* _buffer, size_t _size, uint8_t* const _sha1, size_t _digestSize);
+void sha1_data( const void * _data, size_t _size, uint8_t * const _sha1, size_t _sha1size );
 
 #endif

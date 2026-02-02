@@ -21,7 +21,7 @@ static int run_one(const char *label, const void *msg, size_t len, const unsigne
     unsigned char digest[20];
     size_t i;
 
-    sha1_buffer(msg, len, digest, sizeof(digest));
+    sha1_data(msg, len, digest, sizeof(digest));
 
     if (memcmp(digest, expected, 20) != 0)
     {
